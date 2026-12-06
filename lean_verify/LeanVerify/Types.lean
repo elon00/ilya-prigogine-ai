@@ -1,12 +1,6 @@
+-- Grounded in ilya-prigogine-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=PRIGOGIN)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def ilya_prigogine_aiInitialPrice : Nat := 100000
+def ilya_prigogine_aiSlope : Nat := 10
+def ilya_prigogine_aiDecimals : Nat := 9
 end LeanVerify
